@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fórum - TV Siguinha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Fórum de Discussões</h1>
+    <nav>
+      <a href="visualizacao.html">Início</a>
+      <a href="artigos.html">Artigos</a>
+      <a href="forum.html" class="ativo">Fórum</a>
+      <a href="index.html" id="sair">Sair</a>
+    </nav>
+  </header>
+
+  <main class="forum-container">
+    <h2>Crie um novo tópico</h2>
+    <form id="formTopico">
+      <input type="text" id="tituloTopico" placeholder="Título do tópico" required>
+      <textarea id="descricaoTopico" placeholder="Descrição do tópico..." required></textarea>
+      <button type="submit">Publicar</button>
+    </form>
+
+    <hr>
+
+    <h2>Tópicos Recentes</h2>
+    <div id="listaTopicos"></div>
+  </main>
+
+  <footer>© 2025 TV Siguinha - Todos os direitos reservados</footer>
+  <script src="script.js"></script>
+</body>
+</html>

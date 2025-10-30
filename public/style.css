@@ -1,0 +1,275 @@
+:root {
+  --azul: #0078d4;
+  --azul-escuro: #005fa3;
+  --cinza: #f4f6fa;
+  --branco: #fff;
+  --sombra: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--cinza);
+  color: #333;
+}
+
+header {
+  background: var(--azul);
+  color: var(--branco);
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 8px;
+}
+
+nav a {
+  color: var(--branco);
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 420px;
+  margin: 80px auto;
+  background: var(--branco);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px var(--sombra);
+  text-align: center;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: border 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--azul);
+  outline: none;
+}
+
+button {
+  background: var(--azul);
+  color: var(--branco);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background: var(--azul-escuro);
+  transform: scale(1.02);
+}
+
+.mensagem {
+  background: #e3f6e3;
+  color: #2b662b;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: none;
+}
+
+.mensagem.erro {
+  background: #fce3e3;
+  color: #992222;
+}
+
+.forum-container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#formTopico input, #formTopico textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#formTopico button {
+  background: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#formTopico button:hover {
+  background: #005fa3;
+}
+
+.topico {
+  border: 2px solid #dce6f2;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px 0;
+  transition: 0.2s;
+}
+
+.topico:hover {
+  border-color: #0078d4;
+  background: #f8fbff;
+}
+
+.topico h3 {
+  color: #0078d4;
+  margin-bottom: 5px;
+}
+
+.topico small {
+  color: #555;
+}
+
+.comentarios {
+  margin-top: 10px;
+  padding-left: 10px;
+  border-left: 3px solid #0078d4;
+}
+
+.comentarios p {
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.comentarios form {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.comentarios textarea {
+  flex: 1;
+  resize: none;
+}
+
+.comentarios button {
+  background: #0078d4;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+@keyframes aparecer {
+  from {opacity: 0; transform: translateY(5px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #777;
+  font-size: 14px;
+  background: #e9eef5;
+  margin-top: 30px;
+}
+
+#listaArtigos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.card {
+  background: #ffffff;
+  border: 2px solid #dce6f2;  
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: #0078d4;         
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  color: #0078d4;
+  margin-bottom: 5px;
+}
+
+.card .autor {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.card button {
+  display: inline-block;
+  background: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.card button:hover {
+  background: #005fa3;
+}
+
+
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+}
